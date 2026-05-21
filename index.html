@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spider-Man Fan Site</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b0b0b;
+    color:white;
+    line-height:1.7;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:#c40000;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:62px;
+}
+
+/* ===== NAV ===== */
+nav{
+    background:#111;
+    text-align:center;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    display:inline-block;
+}
+
+nav a:hover{
+    color:red;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    margin-top:0px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:50px;
+    margin-bottom:10px;
+    border-radius:10px;
+}
+
+h2{
+    color:#ff2b2b;
+}
+
+/* ===== LIST ===== */
+ul{
+    padding-left:20px;
+}
+
+/* ===== FACTS GRID ===== */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:10px;
+    margin-top:10px;
+}
+
+.box{
+    background:#222;
+    padding:15px;
+    border-radius:10px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#111;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+    font-size:14px;
+}
+
+/* ===== IMAGE ===== */
+img{
+    width:100%;
+    max-width:400px;
+    display:block;
+    margin:auto;
+    border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🕷️ Spider-Man Fan Site</h1>
+</header>
+
+<!-- NAV -->
+<nav>
+    <a href="#about">Про героя</a>
+    <a href="#story">Історія</a>
+    <a href="#powers">Здібності</a>
+    <a href="#facts">Факти</a>
+</nav>
+
+
+<div class="container">
+
+<!-- ABOUT -->
+<section id="about" class="card">
+    <h2>Про героя</h2>
+    <p>
+        Людина-Павук — один із найвідоміших супергероїв всесвіту Marvel.
+        Він живе подвійним життям: звичайний студент і захисник Нью-Йорка.
+    </p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/52/Spider-Man.jpg" 
+alt="Spider-Man" 
+style="width:400px; border-radius:10px;">
+</section>
+
+<!-- STORY -->
+<section id="story" class="card">
+    <h2>Історія</h2>
+
+    <p>
+        Пітер Паркер отримав сили після укусу радіоактивного павука.
+        Спочатку він використовував їх для себе, але після трагедії зрозумів свою відповідальність.
+    </p>
+
+    <p>
+        Його дядько Бен навчив його головному правилу:
+        <strong>з великою силою приходить велика відповідальність</strong>.
+    </p>
+</section>
+
+<!-- POWERS -->
+<section id="powers" class="card">
+    <h2>Здібності</h2>
+
+    <ul>
+        <li>Надлюдська сила</li>
+        <li>Швидкість та реакція</li>
+        <li>Павуче чуття</li>
+        <li>Лазіння по стінах</li>
+        <li>Використання павутини</li>
+    </ul>
+</section>
+
+<!-- FACTS -->
+<section id="facts" class="card">
+    <h2>Факти</h2>
+
+    <p>
+        Spider-Man з’явився у 1962 році та став одним із найпопулярніших героїв Marvel.
+    </p>
+
+    <p>
+        Він має багато версій у мультивсесвіті, включаючи різних альтернативних героїв.
+    </p>
+
+    <div class="grid">
+
+        <div class="box">Створений у 1962 році</div>
+        <div class="box">Marvel Comics герой</div>
+        <div class="box">Символ відповідальності</div>
+        <div class="box">Має багато фільмів</div>
+
+    </div>
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Spider-Man Fan Site
+</footer>
+
+</body>
+
